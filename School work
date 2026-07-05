@@ -1,0 +1,10 @@
+name = input("Enter your name: ")
+department = input("Enter your department: ")
+age = input("Enter your age: ")
+favorite_course = input("Enter your favorite course: ")
+
+print("\n--- Student Information ---")
+print(f"Name:            {Ajayi Taiwo Paul}")
+print(f"Department:      {Cyber Security}")
+print(f"Age:             {20}")
+print(f"Favorite Course: {COS102}")
